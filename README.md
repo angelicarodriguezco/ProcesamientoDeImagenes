@@ -15,7 +15,7 @@ Desde la raíz del proyecto:
 pip install -r requirements.txt
 ```
 
-## Demo (Fases 1 y 2)
+## Demo
 
 Coloca una imagen de prueba en `data/ejemplo.png` y ejecuta:
 
